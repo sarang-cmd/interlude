@@ -4,6 +4,19 @@
 small game in the margins while an AI response is generating. Its restrained
 amber CRT cabinet stays hidden while the site is idle.
 
+## Screenshots
+
+| Browser arcade                                                                                             | Extension popup                                                                              |
+| ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| ![Noughts and Crosses in the browser arcade, with the 24-game picker](docs/screenshots/browser-arcade.png) | ![Noughts and Crosses in the extension's popup arcade](docs/screenshots/extension-popup.png) |
+
+**Inline cabinet** on a synthetic chat test fixture:
+
+![Breakout running inside an Interlude cabinet beneath a simulated thinking indicator](docs/screenshots/extension-inline.png)
+
+These screenshots show a local source build, not the published v0.2.0 release;
+the popup arcade is not included in that release.
+
 ## Play in your browser
 
 Visit [interlude-sepia.vercel.app](https://interlude-sepia.vercel.app/#arcade) to
