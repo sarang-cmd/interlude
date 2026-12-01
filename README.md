@@ -36,6 +36,9 @@ extension release contains the earlier eight-game build; build from source for
 the 24-game extension until a newer release is published. Speed controls cover
 25% to 400%.
 
+To try the browser arcade locally, run `npm ci` and `npm run dev:website`, then
+open the local URL printed in your terminal.
+
 > Claude, ChatGPT and Gemini use structural signals. ChatGPT and Gemini are
 > **BETA**. Automated site checks use synthetic pages rather than signed-in
 > sessions. Site interfaces change over time.
