@@ -104,7 +104,8 @@ normal one-time tab reload.
 Each cabinet has configurable enablement, speed, difficulty, mute and key
 bindings. Keyboard input is focus-gated; pointer, touch and standard gamepad
 controls can be switched independently. The game picker supports last played
-and random among enabled games.
+and random among enabled games. See the [game roster and mode reference](docs/REQUESTED-GAMES.md)
+for the full list and where each mode runs.
 
 ## Focus Guard and data
 
